@@ -1,0 +1,92 @@
+{
+  "updated": "2026-12-02",
+  "type": "post",
+  "slug": "blog/self-storage-vat-uk",
+  "date": "2026-12-02",
+  "eyebrow": "Costs",
+  "title": "Self Storage VAT: Do You Pay VAT on a Unit? (UK)",
+  "description": "Do you pay VAT on a self storage unit in the UK? Storage is standard-rated at 20%: what that means for households, businesses and comparing quotes fairly.",
+  "h1": "Self storage VAT: do you pay VAT on a storage unit in the UK?",
+  "intro": "Quotes for storage units often arrive as a headline weekly or monthly price, and the question is whether VAT is already in it. In the UK, storage facilities are generally charged at the standard rate of VAT, which is currently 20%. That affects households and businesses differently. Here is what HMRC's guidance says, how to compare quotes properly and what to ask before you sign. Figures and thresholds are as of December 2026.",
+  "cardText": "Is VAT charged on storage units in the UK? The 20% rule, what it means for households and businesses, and what to ask.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1649313444539-a8900c5cdc54",
+    "alt": "A row of drive-up storage units at a storage facility",
+    "credit": "Adam Winger",
+    "creditUrl": "https://unsplash.com/@awcreativeut"
+  },
+  "keywords": [
+    "self storage vat",
+    "vat on storage unit",
+    "do you pay vat on self storage",
+    "storage unit vat uk",
+    "self storage prices inc vat",
+    "is self storage vat exempt",
+    "business storage vat",
+    "can i reclaim vat on storage",
+    "storage unit cost uk",
+    "self storage quote vat"
+  ],
+  "sections": [
+    {
+      "h2": "Is VAT charged on self storage in the UK?",
+      "html": "<p>Yes, in general. HMRC's VAT guidance says that, from 1 October 2012, the standard rate of VAT applies to supplies of storage facilities. Before that, a clearly defined storage space could be exempt as a licence to occupy land, unless the owner chose to charge VAT. HMRC's manual says the current rule is based on the more general use of the space for storage, and the aim was to treat storage consistently across providers.</p><p>The current standard rate is <strong>20%</strong>, according to GOV.UK. So a unit advertised without VAT will cost a fifth more once it is added. If you are working out what you can afford, see our <a href=\"/save-on-storage/\">guide to paying less for storage</a>.</p>"
+    },
+    {
+      "h2": "Prices with VAT and prices without VAT",
+      "html": "<p>Many operators show consumer prices including VAT, and many business-focused quotes show prices excluding VAT. Neither is wrong, but you can only compare quotes like for like if they use the same basis. Ask each provider for the <strong>total you will pay each period including VAT</strong>, and for any one-off fees such as admin, padlock or deposit, and whether VAT applies to them.</p><p>As a quick check, a price shown ex-VAT becomes the VAT-inclusive price when you multiply by 1.2 at the 20% rate. For example, a £100 ex-VAT charge would be £120 with VAT. That figure is only an illustration of the arithmetic, not a real storage price.</p>"
+    },
+    {
+      "h2": "Households: VAT is part of the cost",
+      "html": "<p>If you are storing personal belongings, you cannot reclaim the VAT: it is simply part of what you pay. Compare unit sizes carefully so you do not pay VAT on space you do not need. Our <a href=\"/storage-unit-sizes/\">storage unit size guide</a> and <a href=\"/choosing-a-storage-unit/\">choosing a storage unit</a> page help you pick the smallest unit that fits.</p>"
+    },
+    {
+      "h2": "Businesses: can you reclaim VAT on storage?",
+      "html": "<p>If your business is VAT-registered, VAT you are charged on business purchases can usually be reclaimed, subject to HMRC's rules. GOV.UK explains that the amount you claim back is the VAT-inclusive price minus the price before VAT, and you must have the right records. Check the rules for your own situation on GOV.UK or with an accountant, especially if the space is used partly for private items.</p><p>Registration is compulsory if your taxable turnover goes over <strong>£90,000</strong> in the last 12 months, according to GOV.UK. Smaller firms that are not registered cannot reclaim VAT, so for them the VAT-inclusive price is the real cost. Our <a href=\"/business-storage/\">business storage guide</a> covers sizes and access for stock, tools and records.</p>"
+    },
+    {
+      "h2": "Questions to ask before you sign",
+      "html": "<ul><li>Is the quoted price <strong>including or excluding VAT</strong>?</li><li>Is VAT charged on deposits, admin fees, insurance and other extras?</li><li>Will the invoice show the provider's VAT number and the VAT separately (important if you plan to reclaim it)?</li><li>Does the price change after an introductory period?</li></ul><p>Our <a href=\"/blog/self-storage-contract-what-to-check/\">self storage contract checklist</a> covers the rest of the small print.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is self storage VAT exempt in the UK?",
+      "a": "Generally no. HMRC's guidance says the standard rate of VAT applies to supplies of storage facilities, with effect from 1 October 2012."
+    },
+    {
+      "q": "What is the VAT rate on storage?",
+      "a": "The standard rate, which GOV.UK lists as 20%."
+    },
+    {
+      "q": "Can I reclaim VAT on a storage unit?",
+      "a": "Only if your business is VAT-registered and the storage is for business use, and then subject to HMRC's rules. Households cannot reclaim it."
+    },
+    {
+      "q": "Does this apply outside the UK?",
+      "a": "No. This guide covers UK VAT only. Rules in the US and EU countries differ, so check the local tax authority."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HMRC VAT Land and Property manual: Provision of storage facilities (VATLP17550)",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/vat-land-and-property/vatlp17550"
+    },
+    {
+      "title": "GOV.UK: VAT rates",
+      "url": "https://www.gov.uk/vat-businesses/vat-rates"
+    },
+    {
+      "title": "GOV.UK: Register for VAT",
+      "url": "https://www.gov.uk/register-for-vat"
+    },
+    {
+      "title": "GOV.UK: Reclaiming VAT",
+      "url": "https://www.gov.uk/vat-businesses/reclaim"
+    }
+  ],
+  "related": [
+    "save-on-storage",
+    "blog/self-storage-contract-what-to-check"
+  ]
+}
