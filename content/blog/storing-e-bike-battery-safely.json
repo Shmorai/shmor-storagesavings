@@ -1,0 +1,81 @@
+{
+  "updated": "2026-12-07",
+  "type": "post",
+  "slug": "blog/storing-e-bike-battery-safely",
+  "date": "2026-12-07",
+  "eyebrow": "Safety & storage",
+  "title": "Storing an E-Bike or Scooter Battery Safely (UK)",
+  "description": "How to store and charge an e-bike or e-scooter battery safely at home or in storage: UK government and fire service advice, and what to ask a storage firm.",
+  "h1": "Storing an e-bike or e-scooter battery safely: what UK fire and government advice says",
+  "intro": "Winter is when many people pack the e-bike away. Lithium-ion batteries are safe when looked after, but damaged or badly charged ones can catch fire quickly. Here is the official UK advice on charging and storing them, and what to ask before you put one in a storage unit.",
+  "cardText": "UK government and fire service advice on charging and storing e-bike and e-scooter batteries, and what to ask a storage firm.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Self_Storage_Units_-_Hollinwood_-_geograph.org.uk_-_3049848.jpg/1920px-Self_Storage_Units_-_Hollinwood_-_geograph.org.uk_-_3049848.jpg",
+    "alt": "A row of self-storage units with roller doors on an industrial estate",
+    "credit": "Anthony Parkes / CC BY-SA 2.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Self_Storage_Units_-_Hollinwood_-_geograph.org.uk_-_3049848.jpg"
+  },
+  "keywords": [
+    "store e-bike battery",
+    "e-bike battery storage safety",
+    "how to store e-scooter battery",
+    "lithium ion battery storage uk",
+    "storing an electric bike over winter",
+    "can i store lithium batteries in a storage unit",
+    "e-bike battery fire safety",
+    "where to charge e-bike battery",
+    "e-bike storage unit",
+    "electric bike winter storage"
+  ],
+  "sections": [
+    {
+      "h2": "Why e-bike batteries need extra care",
+      "html": "<p>GOV.UK’s battery safety guidance for e-cycle users warns that damaged batteries can <strong>catch fire rapidly and without warning</strong>, and that lithium battery fires are very hard to put out. Most problems link to damage, the wrong charger, or poor-quality batteries. That is why the official advice starts with buying a complete e-cycle with battery and charger from a reputable retailer and using only genuine replacement parts (as of December 2026).</p>"
+    },
+    {
+      "h2": "Where to store and charge it at home",
+      "html": "<ul><li><strong>Keep it out of escape routes.</strong> GOV.UK says not to charge or store an e-cycle or battery where a fire could stop you leaving the home safely. London Fire Brigade says the same: keep it away from a main exit and never block a way out.</li><li><strong>Use a shed or garage if you can.</strong> GOV.UK suggests storing and charging in a shed or garage separate from the home, with a heat alarm rather than a smoke alarm in garages and kitchens.</li><li><strong>Avoid hot, cold or damp spots,</strong> and keep batteries away from flammable materials and direct sunlight.</li><li><strong>Use a hard, flat surface</strong> that lets heat disperse (London Fire Brigade).</li></ul>"
+    },
+    {
+      "h2": "Charging rules from the official advice",
+      "html": "<ul><li>Use only the supplied charger or one authorised by the manufacturer.</li><li>Charge only while you are awake and alert. Never leave a battery charging while you sleep or are out. London Fire Brigade: never leave a battery charging unattended or while you’re asleep.</li><li>Let a hot battery cool down before charging, do not cover the charger or battery, and unplug once it is full.</li><li>Do not overload sockets or extension leads.</li></ul><p>If you are leaving the bike for the winter, follow the manufacturer’s instructions on storing the battery, including any recommended charge level. GOV.UK points to the maker’s guidance for specifics, so check your manual rather than relying on general tips.</p>"
+    },
+    {
+      "h2": "Can you put an e-bike or battery in a storage unit?",
+      "html": "<p>It depends on the operator. Many storage firms restrict hazardous or flammable goods and some have specific rules about batteries, charging and electrical items. There is no single industry rule, so <strong>ask in writing before you book</strong>:</p><ul><li>Are lithium batteries allowed, and are there limits on size or number?</li><li>Is charging allowed on site? (Assume not unless told.)</li><li>Is the unit insured for fire, and does the operator’s cover or your own policy include the battery? Check our guide on <a href=\"/blog/do-you-need-self-storage-insurance/\">self storage insurance</a>.</li></ul><p>Also read the contract’s prohibited-items clause (see <a href=\"/blog/self-storage-contract-what-to-check/\">10 things to check in a storage contract</a> and <a href=\"/blog/what-not-to-put-in-storage/\">what you can’t put in a storage unit</a>). A safer option can be to store the frame in the unit and keep the battery at home in a suitable place, if the operator allows that.</p>"
+    },
+    {
+      "h2": "Signs of a damaged battery and disposal",
+      "html": "<p>GOV.UK lists warning signs: extreme heat, bulging or leaking, hissing or cracking noises, strong unusual smells and poor charging performance. If you notice these without smoke or fire, unplug the charger and, if safe, move the e-cycle outside away from people, pets and anything combustible. If there is smoke or fire, raise the alarm, get out, stay out and call 999.</p><p>Never put a damaged or end-of-life battery in household waste or normal recycling. GOV.UK says manufacturers or importers must offer free take-back for battery packs, or you can check with your local authority. Browse our <a href=\"/choosing-a-storage-unit/\">storage unit checklist</a> for other questions to ask before you sign.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is it safe to leave an e-bike battery charging overnight?",
+      "a": "GOV.UK and London Fire Brigade both advise against it. Charge only while you are awake and alert, and never leave a battery charging while you sleep or are out."
+    },
+    {
+      "q": "Where should I charge my e-bike?",
+      "a": "Not where a fire could block your exit. GOV.UK suggests a shed or garage separate from the home if possible, on a hard surface, away from flammable materials, with a suitable alarm."
+    },
+    {
+      "q": "Do storage units allow lithium batteries?",
+      "a": "It varies by operator, so ask in writing and check the contract’s prohibited-items clause before you book."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GOV.UK: Battery safety for e-cycle users",
+      "url": "https://www.gov.uk/government/publications/battery-safety-for-e-cycle-users/battery-safety-for-e-cycle-users"
+    },
+    {
+      "title": "London Fire Brigade: Charging e-bike and e-scooter lithium batteries",
+      "url": "https://www.london-fire.gov.uk/safety/lithium-batteries/charging-electric-bike-and-electric-scooter-lithium-batteries"
+    }
+  ],
+  "related": [
+    "vehicle-storage",
+    "choosing-a-storage-unit",
+    "blog/what-not-to-put-in-storage"
+  ]
+}
