@@ -1,0 +1,80 @@
+{
+  "updated": "2026-12-11",
+  "type": "post",
+  "slug": "blog/storage-container-garden-planning-permission",
+  "date": "2026-12-11",
+  "eyebrow": "Container storage",
+  "title": "Storage Container in Your Garden: Planning Rules",
+  "description": "Do you need planning permission for a storage or shipping container in your garden? What the Planning Portal says about height, boundaries and protected land.",
+  "h1": "Do you need planning permission for a storage container at home?",
+  "intro": "A steel container in the garden can be cheaper than renting a unit, but it is also a building, and councils treat it as one. The Planning Portal’s guide to outbuildings sets out the height, location and boundary limits that decide whether permission is needed. Here are the rules in plain English, plus when a rented unit is the simpler choice.",
+  "cardText": "Height, boundary and protected-land limits for putting a storage container in your garden.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1605732562742-3023a888e56e",
+    "alt": "Stacked orange shipping containers against a deep blue sky",
+    "credit": "Aron Yigin",
+    "creditUrl": "https://unsplash.com/@aronyigin"
+  },
+  "keywords": [
+    "storage container planning permission",
+    "shipping container garden planning permission uk",
+    "do i need planning permission for a shipping container",
+    "container in garden permitted development",
+    "outbuilding planning permission rules",
+    "2.5 metre boundary rule outbuilding",
+    "storage container in back garden",
+    "garden container conservation area",
+    "container storage at home uk",
+    "shipping container storage rules"
+  ],
+  "sections": [
+    {
+      "h2": "Is a storage container an outbuilding?",
+      "html": "<p>The Planning Portal does not give separate rules for shipping or storage containers. They appear only in the height limit near a boundary and in the size limit for protected areas, which strongly suggests you should assess a container <strong>as you would any outbuilding</strong>. Its guide to outbuildings is described as introductory rather than definitive, and local rules or conditions may apply, so confirm with your local planning authority before you buy or place one.</p>"
+    },
+    {
+      "h2": "When an outbuilding does not need planning permission",
+      "html": "<p>The Planning Portal says outbuildings are generally <strong>permitted development</strong>, meaning no planning application, if they meet these conditions (as of December 2026):</p><ul><li><strong>Location:</strong> not on land in front of a wall that forms the principal elevation (usually the front of the house).</li><li><strong>Height:</strong> single storey, with a maximum eaves height of 2.5 metres, and a maximum overall height of 4 metres with a dual-pitched roof or 3 metres with any other roof type.</li><li><strong>Boundaries:</strong> within 2 metres of the boundary of your property, a building, enclosure or container must not exceed 2.5 metres in height.</li><li><strong>Platforms:</strong> no verandas, balconies or raised platforms, and any platform must not exceed 0.3 metres.</li><li><strong>Coverage:</strong> no more than half the land around the “original house” may be covered by additions or other buildings. The original house is the house as first built, or as it stood on 1 July 1948 if built earlier.</li></ul><p>A standard container is often around 2.6 metres tall, so check the exact dimensions of the one you plan to buy against the 2.5 metre limit if it will sit near a fence. Your supplier can give measurements.</p>"
+    },
+    {
+      "h2": "Extra limits in protected areas",
+      "html": "<p>Some places have tighter rules. According to the Planning Portal:</p><ul><li>In <strong>National Parks, the Broads, Areas of Outstanding Natural Beauty and World Heritage Sites</strong>, buildings, enclosures, containers and pools more than 20 metres from the house are limited to 10 square metres in total.</li><li>On <strong>designated land</strong>, including those areas and conservation areas, buildings, enclosures, containers and pools at the <strong>side</strong> of a property need planning permission.</li><li>If your house is a <strong>listed building</strong>, any outbuilding within its curtilage needs planning permission.</li></ul><p>These allowances also do not cover flats and maisonettes, converted houses, or areas with a planning condition or an Article 4 Direction removing permitted development rights.</p>"
+    },
+    {
+      "h2": "Other things to check first",
+      "html": "<ul><li><strong>Use.</strong> The permitted development guidance covers ordinary household outbuildings. Running a business from a container or letting it out may be treated differently, so ask your council.</li><li><strong>Neighbours and access.</strong> Delivery lorries need space and a firm, level base. Check any lease, covenant or tenancy terms too.</li><li><strong>Insurance.</strong> Tell your home insurer what you store. Our <a href=\"/blog/do-you-need-self-storage-insurance/\">self storage insurance guide</a> explains cover for stored goods.</li></ul>"
+    },
+    {
+      "h2": "Container at home or a rented unit?",
+      "html": "<p>If the rules rule out the spot you had in mind, or you only need space for a few months, a rented unit avoids planning questions altogether. Compare the two in our <a href=\"/blog/container-vs-storage-unit/\">container vs storage unit guide</a>, read more about <a href=\"/container-storage/\">container storage</a>, or see <a href=\"/save-on-storage/\">how to pay less on storage</a>.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need planning permission for a shipping container in my garden?",
+      "a": "Often not, if it meets the Planning Portal’s outbuilding conditions on location, height, boundary distance and land coverage. Protected areas and listed buildings have extra limits, so check with your local planning authority."
+    },
+    {
+      "q": "How tall can a container be near my boundary?",
+      "a": "The Planning Portal says that within 2 metres of the boundary of your property, a building, enclosure or container must not exceed 2.5 metres in height to stay within permitted development."
+    },
+    {
+      "q": "Can I put a container at the front of my house?",
+      "a": "Not under permitted development. The Planning Portal says outbuildings must not be on land in front of a wall that forms the principal elevation of the house."
+    },
+    {
+      "q": "Do the rules differ in a conservation area or National Park?",
+      "a": "Yes. In National Parks, the Broads, AONBs and World Heritage Sites, containers more than 20 metres from the house are limited to 10 square metres in total, and on designated land, those at the side of a property need planning permission."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Planning Portal: Do outbuildings need planning permission?",
+      "url": "https://www.planningportal.co.uk/permission/common-projects/outbuildings/planning-permission"
+    }
+  ],
+  "related": [
+    "container-storage",
+    "blog/container-vs-storage-unit"
+  ]
+}
